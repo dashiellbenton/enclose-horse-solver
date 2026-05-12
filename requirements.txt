@@ -1,0 +1,3 @@
+# Optional: improves screenshot OCR cropping/enlargement. The solver and manual UI
+# work without this package; the Tesseract OCR executable is installed separately.
+Pillow>=10
